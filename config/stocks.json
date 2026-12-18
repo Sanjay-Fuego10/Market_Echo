@@ -1,0 +1,7 @@
+{
+  "stocks": [
+    {"ticker": "AAPL", "company": "Apple Inc."},
+    {"ticker": "MSFT", "company": "Microsoft Corporation"},
+    {"ticker": "TSLA", "company": "Tesla, Inc."}
+  ]
+}

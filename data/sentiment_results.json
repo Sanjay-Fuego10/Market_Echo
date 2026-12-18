@@ -1,0 +1,4055 @@
+[
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Apple's Market Value Grew From $350 Billion to $5 Trillion During Tim Cook's 15 Years as CEO. Here's What That Growth Curve Means for Apple's Next Chapter Under John Ternus.",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/apples-market-value-grew-350-200700602.html",
+    "published_at": "2026-10-17T20:07:00+00:00",
+    "analyzed_at": "2026-10-18T07:24:17.910027+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.6124,
+      "positive": 0.152,
+      "neutral": 0.848,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 343.4599914550781,
+      "previous_close": 340.6719
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Apple bets on the same Siri AI technology with new HomeView device that led to a $250M settlement for iPhone users",
+    "publisher": "Moneywise",
+    "url": "https://finance.yahoo.com/technology/ai/articles/apple-bets-same-siri-ai-183000417.html",
+    "published_at": "2026-10-17T18:30:00+00:00",
+    "analyzed_at": "2026-10-18T07:24:17.915808+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 343.4599914550781,
+      "previous_close": 340.6719
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Apple's new CEO just teamed up with Tim Cook's old rival",
+    "publisher": "TheStreet",
+    "url": "https://finance.yahoo.com/technology/ai/articles/apples-ceo-just-teamed-tim-161700129.html",
+    "published_at": "2026-10-17T16:17:00+00:00",
+    "analyzed_at": "2026-10-18T07:24:17.915808+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 343.4599914550781,
+      "previous_close": 340.6719
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "$10,000 Invested in Apple Could Be Worth This Much by 2031",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/10-000-invested-apple-could-154902770.html",
+    "published_at": "2026-10-17T15:49:02+00:00",
+    "analyzed_at": "2026-10-18T07:24:17.921186+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.2263,
+      "positive": 0.16,
+      "neutral": 0.84,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 343.4599914550781,
+      "previous_close": 340.6719
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Apple, Nvidia each gave $25M to Trump's White House ballroom — but the president's own name is nowhere on the donor list",
+    "publisher": "Moneywise",
+    "url": "https://finance.yahoo.com/economy/policy/articles/apple-nvidia-gave-25m-trumps-150000953.html",
+    "published_at": "2026-10-17T15:00:00+00:00",
+    "analyzed_at": "2026-10-18T07:24:17.931554+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 343.4599914550781,
+      "previous_close": 340.6719
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Apple’s $1,999 Foldable iPhone Sold Out in Minutes. Deliveries Now Slip to January",
+    "publisher": "24/7 Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/apple-1-999-foldable-iphone-145018158.html",
+    "published_at": "2026-10-17T14:50:18+00:00",
+    "analyzed_at": "2026-10-18T07:24:17.931554+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 343.4599914550781,
+      "previous_close": 340.6719
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Apple Hit a Record Close Ahead of Its November 2 Report. Here’s What Charging for Extra Siri AI Could Mean for the Stock",
+    "publisher": "TIKR",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/apple-hit-record-close-ahead-144812244.html",
+    "published_at": "2026-10-17T14:48:12+00:00",
+    "analyzed_at": "2026-10-18T07:24:17.939457+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 343.4599914550781,
+      "previous_close": 340.6719
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Apple's New Home Collection Gives Investors Another Reason to Remain Bullish",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/technology/articles/apples-home-collection-gives-investors-133500850.html",
+    "published_at": "2026-10-17T13:35:00+00:00",
+    "analyzed_at": "2026-10-18T07:24:17.943121+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 343.4599914550781,
+      "previous_close": 340.6719
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "What Happens When You Replace SCHD With JEPQ in a $945,000 Income Portfolio",
+    "publisher": "24/7 Wall St.",
+    "url": "https://finance.yahoo.com/markets/options/articles/happens-replace-schd-jepq-945-121357944.html",
+    "published_at": "2026-10-17T12:13:57+00:00",
+    "analyzed_at": "2026-10-18T07:24:17.945441+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 343.4599914550781,
+      "previous_close": 340.6719
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Apple, Salesforce Lead Five Stocks Near Buy Points As Market Struggles",
+    "publisher": "Investor's Business Daily",
+    "url": "https://finance.yahoo.com/m/2ea92b1d-49c9-3825-bb7f-1768711b7070/apple%2C-salesforce-lead-five.html",
+    "published_at": "2026-10-17T12:00:51+00:00",
+    "analyzed_at": "2026-10-18T07:24:17.950075+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.3612,
+      "positive": 0.0,
+      "neutral": 0.8,
+      "negative": 0.2
+    },
+    "quote": {
+      "last_price": 343.4599914550781,
+      "previous_close": 340.6719
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "3 Quality Stocks With ROE Over 30%",
+    "publisher": "Simply Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/3-quality-stocks-roe-over-061001345.html",
+    "published_at": "2026-10-18T06:10:01+00:00",
+    "analyzed_at": "2026-10-18T07:24:17.953527+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 529.0499877929688,
+      "previous_close": 536.65
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Microsoft (MSFT) Is Facing Fresh Regulatory Pressure",
+    "publisher": "Simply Wall St.",
+    "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-facing-fresh-regulatory-191124990.html",
+    "published_at": "2026-10-17T19:11:24+00:00",
+    "analyzed_at": "2026-10-18T07:24:17.955539+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0258,
+      "positive": 0.242,
+      "neutral": 0.526,
+      "negative": 0.232
+    },
+    "quote": {
+      "last_price": 529.0499877929688,
+      "previous_close": 536.65
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "UBS resets Microsoft stock price target for investors",
+    "publisher": "TheStreet",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/ubs-resets-microsoft-stock-price-143700768.html",
+    "published_at": "2026-10-17T14:37:00+00:00",
+    "analyzed_at": "2026-10-18T07:24:17.958537+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 529.0499877929688,
+      "previous_close": 536.65
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Here's How Microsoft's $175 Billion in Capital Expenditures Is Hurting Its Business",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/heres-microsofts-175-billion-capital-143600534.html",
+    "published_at": "2026-10-17T14:36:00+00:00",
+    "analyzed_at": "2026-10-18T07:24:17.963149+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.4019,
+      "positive": 0.0,
+      "neutral": 0.803,
+      "negative": 0.197
+    },
+    "quote": {
+      "last_price": 529.0499877929688,
+      "previous_close": 536.65
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "BofA Warns AI Investors Could Lose Even If the Technology Works",
+    "publisher": "24/7 Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/bofa-warns-ai-investors-could-114411469.html",
+    "published_at": "2026-10-17T11:44:11+00:00",
+    "analyzed_at": "2026-10-18T07:24:17.966365+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.4767,
+      "positive": 0.0,
+      "neutral": 0.687,
+      "negative": 0.313
+    },
+    "quote": {
+      "last_price": 529.0499877929688,
+      "previous_close": 536.65
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "What would superintelligence look and feel like?",
+    "publisher": "Investing.com",
+    "url": "https://finance.yahoo.com/technology/ai/articles/superintelligence-look-feel-050934162.html",
+    "published_at": "2026-10-17T05:09:34+00:00",
+    "analyzed_at": "2026-10-18T07:24:17.970159+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.3612,
+      "positive": 0.294,
+      "neutral": 0.706,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 529.0499877929688,
+      "previous_close": 536.65
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Why You Should Think About Palantir Differently Now",
+    "publisher": "Trefis",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/why-think-palantir-differently-now-025036808.html",
+    "published_at": "2026-10-17T02:50:36+00:00",
+    "analyzed_at": "2026-10-18T07:24:17.973172+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 529.0499877929688,
+      "previous_close": 536.65
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Elon Musk’s Roadster, Nvidia’s Space AI Push, Nadella’s Security Warning: Mag 7 Voices This Week",
+    "publisher": "Stocktwits",
+    "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-roadster-nvidia-space-024645282.html",
+    "published_at": "2026-10-17T02:46:45+00:00",
+    "analyzed_at": "2026-10-18T07:24:17.977596+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.135,
+      "neutral": 0.73,
+      "negative": 0.135
+    },
+    "quote": {
+      "last_price": 529.0499877929688,
+      "previous_close": 536.65
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Stock Market Today, Oct. 16: Apple Edges Higher on iPhone Duo Preorder Surge",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-oct-16-214934492.html",
+    "published_at": "2026-10-16T21:49:34+00:00",
+    "analyzed_at": "2026-10-18T07:24:17.980404+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 529.0499877929688,
+      "previous_close": 536.65
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "China proposes export controls on solar-manufacturing technologies",
+    "publisher": "Reuters",
+    "url": "https://finance.yahoo.com/news/china-proposes-export-controls-solar-062246136.html",
+    "published_at": "2026-10-18T06:22:46+00:00",
+    "analyzed_at": "2026-10-18T07:24:17.983302+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 354.7200012207031,
+      "previous_close": 362.2744
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "3 Founder Led Stocks With Up To 31% ROE",
+    "publisher": "Simply Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/3-founder-led-stocks-31-031801713.html",
+    "published_at": "2026-10-18T03:18:01+00:00",
+    "analyzed_at": "2026-10-18T07:24:17.986836+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 354.7200012207031,
+      "previous_close": 362.2744
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "Dow Jones Futures Loom After S&P 500, Nasdaq Break Support; Will Meta Earnings Save AI?",
+    "publisher": "Investor's Business Daily",
+    "url": "https://finance.yahoo.com/m/4342d021-69d3-3aa1-9753-76f72c9ba95d/dow-jones-futures-loom-after.html",
+    "published_at": "2026-10-18T02:57:39+00:00",
+    "analyzed_at": "2026-10-18T07:24:17.990241+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.6124,
+      "positive": 0.298,
+      "neutral": 0.606,
+      "negative": 0.096
+    },
+    "quote": {
+      "last_price": 354.7200012207031,
+      "previous_close": 362.2744
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "Tesla (TSLA) Gets A Lift From China’s $37 Billion Subsidies And EV Tipping Point",
+    "publisher": "Simply Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-gets-lift-china-231619635.html",
+    "published_at": "2026-10-17T23:16:19+00:00",
+    "analyzed_at": "2026-10-18T07:24:17.992878+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 354.7200012207031,
+      "previous_close": 362.2744
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "Rivian's Key to Success May Not Be Its Vehicles",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/rivians-key-success-may-not-170500331.html",
+    "published_at": "2026-10-17T17:05:00+00:00",
+    "analyzed_at": "2026-10-18T07:24:17.996049+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.5719,
+      "positive": 0.316,
+      "neutral": 0.684,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 354.7200012207031,
+      "previous_close": 362.2744
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "Tesla Just Won in Court: Self-Driving Buyers Can’t Sue as a Class",
+    "publisher": "24/7 Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-just-won-court-self-151022113.html",
+    "published_at": "2026-10-17T15:10:22+00:00",
+    "analyzed_at": "2026-10-18T07:24:18.000509+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.5719,
+      "positive": 0.252,
+      "neutral": 0.748,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 354.7200012207031,
+      "previous_close": 362.2744
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "China Is Paying People to Shop. It’s a Boom for Tech.",
+    "publisher": "Barrons.com",
+    "url": "https://finance.yahoo.com/m/89f4aa8d-4229-3933-b160-1087cd360049/china-is-paying-people-to.html",
+    "published_at": "2026-10-17T11:00:00+00:00",
+    "analyzed_at": "2026-10-18T07:24:18.004017+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 354.7200012207031,
+      "previous_close": 362.2744
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "What Tesla’s Flying Roadster Really Means for the Global Auto Race",
+    "publisher": "The Wall Street Journal",
+    "url": "https://finance.yahoo.com/m/8d116ac8-959d-30b7-ab83-dcd22db2f4ed/what-tesla%E2%80%99s-flying-roadster.html",
+    "published_at": "2026-10-17T09:30:00+00:00",
+    "analyzed_at": "2026-10-18T07:24:18.007521+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 354.7200012207031,
+      "previous_close": 362.2744
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "History Says Tesla Stock Swings Hard on Earnings. It Has Moved 8% or More After 10 of Its Last 15 Reports.",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/history-says-tesla-stock-swings-084901206.html",
+    "published_at": "2026-10-17T08:49:01+00:00",
+    "analyzed_at": "2026-10-18T07:24:18.013601+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.1027,
+      "positive": 0.0,
+      "neutral": 0.935,
+      "negative": 0.065
+    },
+    "quote": {
+      "last_price": 354.7200012207031,
+      "previous_close": 362.2744
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Apple's Market Value Grew From $350 Billion to $5 Trillion During Tim Cook's 15 Years as CEO. Here's What That Growth Curve Means for Apple's Next Chapter Under John Ternus.",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/apples-market-value-grew-350-200700602.html",
+    "published_at": "2026-10-17T20:07:00+00:00",
+    "analyzed_at": "2026-10-18T07:41:07.326165+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.6124,
+      "positive": 0.152,
+      "neutral": 0.848,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 343.4599914550781,
+      "previous_close": 340.6719
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Apple bets on the same Siri AI technology with new HomeView device that led to a $250M settlement for iPhone users",
+    "publisher": "Moneywise",
+    "url": "https://finance.yahoo.com/technology/ai/articles/apple-bets-same-siri-ai-183000417.html",
+    "published_at": "2026-10-17T18:30:00+00:00",
+    "analyzed_at": "2026-10-18T07:41:07.331852+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 343.4599914550781,
+      "previous_close": 340.6719
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Apple's new CEO just teamed up with Tim Cook's old rival",
+    "publisher": "TheStreet",
+    "url": "https://finance.yahoo.com/technology/ai/articles/apples-ceo-just-teamed-tim-161700129.html",
+    "published_at": "2026-10-17T16:17:00+00:00",
+    "analyzed_at": "2026-10-18T07:41:07.335844+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 343.4599914550781,
+      "previous_close": 340.6719
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "$10,000 Invested in Apple Could Be Worth This Much by 2031",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/10-000-invested-apple-could-154902770.html",
+    "published_at": "2026-10-17T15:49:02+00:00",
+    "analyzed_at": "2026-10-18T07:41:07.340965+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.2263,
+      "positive": 0.16,
+      "neutral": 0.84,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 343.4599914550781,
+      "previous_close": 340.6719
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Apple, Nvidia each gave $25M to Trump's White House ballroom — but the president's own name is nowhere on the donor list",
+    "publisher": "Moneywise",
+    "url": "https://finance.yahoo.com/economy/policy/articles/apple-nvidia-gave-25m-trumps-150000953.html",
+    "published_at": "2026-10-17T15:00:00+00:00",
+    "analyzed_at": "2026-10-18T07:41:07.344138+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 343.4599914550781,
+      "previous_close": 340.6719
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Apple’s $1,999 Foldable iPhone Sold Out in Minutes. Deliveries Now Slip to January",
+    "publisher": "24/7 Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/apple-1-999-foldable-iphone-145018158.html",
+    "published_at": "2026-10-17T14:50:18+00:00",
+    "analyzed_at": "2026-10-18T07:41:07.350904+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 343.4599914550781,
+      "previous_close": 340.6719
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Apple Hit a Record Close Ahead of Its November 2 Report. Here’s What Charging for Extra Siri AI Could Mean for the Stock",
+    "publisher": "TIKR",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/apple-hit-record-close-ahead-144812244.html",
+    "published_at": "2026-10-17T14:48:12+00:00",
+    "analyzed_at": "2026-10-18T07:41:07.356644+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 343.4599914550781,
+      "previous_close": 340.6719
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Apple's New Home Collection Gives Investors Another Reason to Remain Bullish",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/technology/articles/apples-home-collection-gives-investors-133500850.html",
+    "published_at": "2026-10-17T13:35:00+00:00",
+    "analyzed_at": "2026-10-18T07:41:07.360647+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 343.4599914550781,
+      "previous_close": 340.6719
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "What Happens When You Replace SCHD With JEPQ in a $945,000 Income Portfolio",
+    "publisher": "24/7 Wall St.",
+    "url": "https://finance.yahoo.com/markets/options/articles/happens-replace-schd-jepq-945-121357944.html",
+    "published_at": "2026-10-17T12:13:57+00:00",
+    "analyzed_at": "2026-10-18T07:41:07.366169+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 343.4599914550781,
+      "previous_close": 340.6719
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Apple, Salesforce Lead Five Stocks Near Buy Points As Market Struggles",
+    "publisher": "Investor's Business Daily",
+    "url": "https://finance.yahoo.com/m/2ea92b1d-49c9-3825-bb7f-1768711b7070/apple%2C-salesforce-lead-five.html",
+    "published_at": "2026-10-17T12:00:51+00:00",
+    "analyzed_at": "2026-10-18T07:41:07.369228+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.3612,
+      "positive": 0.0,
+      "neutral": 0.8,
+      "negative": 0.2
+    },
+    "quote": {
+      "last_price": 343.4599914550781,
+      "previous_close": 340.6719
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "3 Quality Stocks With ROE Over 30%",
+    "publisher": "Simply Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/3-quality-stocks-roe-over-061001345.html",
+    "published_at": "2026-10-18T06:10:01+00:00",
+    "analyzed_at": "2026-10-18T07:41:07.373906+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 529.0499877929688,
+      "previous_close": 536.65
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Microsoft (MSFT) Is Facing Fresh Regulatory Pressure",
+    "publisher": "Simply Wall St.",
+    "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-facing-fresh-regulatory-191124990.html",
+    "published_at": "2026-10-17T19:11:24+00:00",
+    "analyzed_at": "2026-10-18T07:41:07.379128+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0258,
+      "positive": 0.242,
+      "neutral": 0.526,
+      "negative": 0.232
+    },
+    "quote": {
+      "last_price": 529.0499877929688,
+      "previous_close": 536.65
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "UBS resets Microsoft stock price target for investors",
+    "publisher": "TheStreet",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/ubs-resets-microsoft-stock-price-143700768.html",
+    "published_at": "2026-10-17T14:37:00+00:00",
+    "analyzed_at": "2026-10-18T07:41:07.381599+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 529.0499877929688,
+      "previous_close": 536.65
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Here's How Microsoft's $175 Billion in Capital Expenditures Is Hurting Its Business",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/heres-microsofts-175-billion-capital-143600534.html",
+    "published_at": "2026-10-17T14:36:00+00:00",
+    "analyzed_at": "2026-10-18T07:41:07.388874+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.4019,
+      "positive": 0.0,
+      "neutral": 0.803,
+      "negative": 0.197
+    },
+    "quote": {
+      "last_price": 529.0499877929688,
+      "previous_close": 536.65
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "BofA Warns AI Investors Could Lose Even If the Technology Works",
+    "publisher": "24/7 Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/bofa-warns-ai-investors-could-114411469.html",
+    "published_at": "2026-10-17T11:44:11+00:00",
+    "analyzed_at": "2026-10-18T07:41:07.393990+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.4767,
+      "positive": 0.0,
+      "neutral": 0.687,
+      "negative": 0.313
+    },
+    "quote": {
+      "last_price": 529.0499877929688,
+      "previous_close": 536.65
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "What would superintelligence look and feel like?",
+    "publisher": "Investing.com",
+    "url": "https://finance.yahoo.com/technology/ai/articles/superintelligence-look-feel-050934162.html",
+    "published_at": "2026-10-17T05:09:34+00:00",
+    "analyzed_at": "2026-10-18T07:41:07.398105+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.3612,
+      "positive": 0.294,
+      "neutral": 0.706,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 529.0499877929688,
+      "previous_close": 536.65
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Why You Should Think About Palantir Differently Now",
+    "publisher": "Trefis",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/why-think-palantir-differently-now-025036808.html",
+    "published_at": "2026-10-17T02:50:36+00:00",
+    "analyzed_at": "2026-10-18T07:41:07.402423+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 529.0499877929688,
+      "previous_close": 536.65
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Elon Musk’s Roadster, Nvidia’s Space AI Push, Nadella’s Security Warning: Mag 7 Voices This Week",
+    "publisher": "Stocktwits",
+    "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-roadster-nvidia-space-024645282.html",
+    "published_at": "2026-10-17T02:46:45+00:00",
+    "analyzed_at": "2026-10-18T07:41:07.407433+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.135,
+      "neutral": 0.73,
+      "negative": 0.135
+    },
+    "quote": {
+      "last_price": 529.0499877929688,
+      "previous_close": 536.65
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Stock Market Today, Oct. 16: Apple Edges Higher on iPhone Duo Preorder Surge",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-oct-16-214934492.html",
+    "published_at": "2026-10-16T21:49:34+00:00",
+    "analyzed_at": "2026-10-18T07:41:07.414614+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 529.0499877929688,
+      "previous_close": 536.65
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "Elon Musk Says Optimus Is Tesla's Most Important Product. These 3 Suppliers Get Paid Before Tesla Does.",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-says-optimus-teslas-072500688.html",
+    "published_at": "2026-10-18T07:25:00+00:00",
+    "analyzed_at": "2026-10-18T07:41:07.415611+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.2716,
+      "positive": 0.116,
+      "neutral": 0.884,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 354.7200012207031,
+      "previous_close": 362.2744
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "China proposes export controls on solar-manufacturing technologies",
+    "publisher": "Reuters",
+    "url": "https://finance.yahoo.com/news/china-proposes-export-controls-solar-062246136.html",
+    "published_at": "2026-10-18T06:22:46+00:00",
+    "analyzed_at": "2026-10-18T07:41:07.422756+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 354.7200012207031,
+      "previous_close": 362.2744
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "3 Founder Led Stocks With Up To 31% ROE",
+    "publisher": "Simply Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/3-founder-led-stocks-31-031801713.html",
+    "published_at": "2026-10-18T03:18:01+00:00",
+    "analyzed_at": "2026-10-18T07:41:07.430794+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 354.7200012207031,
+      "previous_close": 362.2744
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "Dow Jones Futures Loom After S&P 500, Nasdaq Break Support; Will Meta Earnings Save AI?",
+    "publisher": "Investor's Business Daily",
+    "url": "https://finance.yahoo.com/m/4342d021-69d3-3aa1-9753-76f72c9ba95d/dow-jones-futures-loom-after.html",
+    "published_at": "2026-10-18T02:57:39+00:00",
+    "analyzed_at": "2026-10-18T07:41:07.435866+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.6124,
+      "positive": 0.298,
+      "neutral": 0.606,
+      "negative": 0.096
+    },
+    "quote": {
+      "last_price": 354.7200012207031,
+      "previous_close": 362.2744
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "Tesla (TSLA) Gets A Lift From China’s $37 Billion Subsidies And EV Tipping Point",
+    "publisher": "Simply Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-gets-lift-china-231619635.html",
+    "published_at": "2026-10-17T23:16:19+00:00",
+    "analyzed_at": "2026-10-18T07:41:07.441735+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 354.7200012207031,
+      "previous_close": 362.2744
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "Rivian's Key to Success May Not Be Its Vehicles",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/rivians-key-success-may-not-170500331.html",
+    "published_at": "2026-10-17T17:05:00+00:00",
+    "analyzed_at": "2026-10-18T07:41:07.445497+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.5719,
+      "positive": 0.316,
+      "neutral": 0.684,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 354.7200012207031,
+      "previous_close": 362.2744
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "Tesla Just Won in Court: Self-Driving Buyers Can’t Sue as a Class",
+    "publisher": "24/7 Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-just-won-court-self-151022113.html",
+    "published_at": "2026-10-17T15:10:22+00:00",
+    "analyzed_at": "2026-10-18T07:41:07.454624+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.5719,
+      "positive": 0.252,
+      "neutral": 0.748,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 354.7200012207031,
+      "previous_close": 362.2744
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "China Is Paying People to Shop. It’s a Boom for Tech.",
+    "publisher": "Barrons.com",
+    "url": "https://finance.yahoo.com/m/89f4aa8d-4229-3933-b160-1087cd360049/china-is-paying-people-to.html",
+    "published_at": "2026-10-17T11:00:00+00:00",
+    "analyzed_at": "2026-10-18T07:41:07.550812+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 354.7200012207031,
+      "previous_close": 362.2744
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "What Tesla’s Flying Roadster Really Means for the Global Auto Race",
+    "publisher": "The Wall Street Journal",
+    "url": "https://finance.yahoo.com/m/8d116ac8-959d-30b7-ab83-dcd22db2f4ed/what-tesla%E2%80%99s-flying-roadster.html",
+    "published_at": "2026-10-17T09:30:00+00:00",
+    "analyzed_at": "2026-10-18T07:41:08.161900+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 354.7200012207031,
+      "previous_close": 362.2744
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "The Beleaguered Chip Sellers Getting Their Revenge on Apple",
+    "publisher": "The Wall Street Journal",
+    "url": "https://finance.yahoo.com/m/4b9e382e-3811-3656-b664-b205b85c5b89/the-beleaguered-chip-sellers.html",
+    "published_at": "2026-10-29T01:00:00+00:00",
+    "analyzed_at": "2026-10-29T05:23:12.769586+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.5267,
+      "positive": 0.0,
+      "neutral": 0.702,
+      "negative": 0.298
+    },
+    "quote": {
+      "last_price": 343.8299865722656,
+      "previous_close": 347.1077
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "November Is Already Dated: HomeView Ships Nov 13, Wells Fargo’s Agent Contract Goes Live Nov 24, Black Friday Is Nov 27",
+    "publisher": "Forkast News",
+    "url": "https://finance.yahoo.com/technology/ai/articles/november-already-dated-homeview-ships-001307571.html",
+    "published_at": "2026-10-29T00:13:07+00:00",
+    "analyzed_at": "2026-10-29T05:23:13.106617+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.25,
+      "positive": 0.091,
+      "neutral": 0.909,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 343.8299865722656,
+      "previous_close": 347.1077
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "33 Wall Street Giants Block Tokenized Stocks, But Apple and Tesla Stay Silent",
+    "publisher": "BeInCrypto",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/33-wall-street-giants-block-000814522.html",
+    "published_at": "2026-10-29T00:08:14+00:00",
+    "analyzed_at": "2026-10-29T05:23:13.359917+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.2382,
+      "positive": 0.0,
+      "neutral": 0.86,
+      "negative": 0.14
+    },
+    "quote": {
+      "last_price": 343.8299865722656,
+      "previous_close": 347.1077
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Berkshire Likely Has a Loss on Its Big Alphabet Stake After Earnings Miss",
+    "publisher": "Barrons.com",
+    "url": "https://finance.yahoo.com/m/e674c520-4d31-34c2-aa62-b979d0d1dea7/berkshire-likely-has-a-loss.html",
+    "published_at": "2026-10-28T22:40:00+00:00",
+    "analyzed_at": "2026-10-29T05:23:13.623420+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.4404,
+      "positive": 0.0,
+      "neutral": 0.738,
+      "negative": 0.262
+    },
+    "quote": {
+      "last_price": 343.8299865722656,
+      "previous_close": 347.1077
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Apple Stock And Other Quality Growth Names For Higher Rates",
+    "publisher": "Simply Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-other-quality-growth-220952696.html",
+    "published_at": "2026-10-28T22:09:52+00:00",
+    "analyzed_at": "2026-10-29T05:23:13.870483+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.3818,
+      "positive": 0.224,
+      "neutral": 0.776,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 343.8299865722656,
+      "previous_close": 347.1077
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Apple stock flashes rare signal before crucial earnings",
+    "publisher": "TheStreet",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-flashes-rare-signal-220700105.html",
+    "published_at": "2026-10-28T22:07:00+00:00",
+    "analyzed_at": "2026-10-29T05:23:14.146099+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 343.8299865722656,
+      "previous_close": 347.1077
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Stocks Are Calm, but There Is Real Volatility Hiding in Big Tech",
+    "publisher": "Barrons.com",
+    "url": "https://finance.yahoo.com/m/0e522231-6b9f-3989-97b5-7a275c29b8cc/stocks-are-calm%2C-but-there-is.html",
+    "published_at": "2026-10-28T21:48:00+00:00",
+    "analyzed_at": "2026-10-29T05:23:14.466107+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.2846,
+      "positive": 0.114,
+      "neutral": 0.692,
+      "negative": 0.194
+    },
+    "quote": {
+      "last_price": 343.8299865722656,
+      "previous_close": 347.1077
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Apple Wraps Up Fall Product Launches With Touch-Screen Notebook",
+    "publisher": "Investor's Business Daily",
+    "url": "https://finance.yahoo.com/m/78b257c1-5627-3af7-8412-8d63d99da1b9/apple-wraps-up-fall-product.html",
+    "published_at": "2026-10-28T21:11:06+00:00",
+    "analyzed_at": "2026-10-29T05:23:14.758175+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 343.8299865722656,
+      "previous_close": 347.1077
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Global Product Take-Back Program Market Report 2026 | Capitalize on 10.7% CAGR to $63.73 Billion by 2030 as Apple, Amazon, Samsung, Dell, and Sony Scale Circular Returns",
+    "publisher": "GlobeNewswire",
+    "url": "https://finance.yahoo.com/markets/articles/global-product-back-program-market-205800283.html",
+    "published_at": "2026-10-28T20:58:00+00:00",
+    "analyzed_at": "2026-10-29T05:23:15.053952+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.1779,
+      "positive": 0.061,
+      "neutral": 0.939,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 343.8299865722656,
+      "previous_close": 347.1077
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Asia stocks fall as Alphabet, Samsung results disappoint; more tech earnings loom",
+    "publisher": "Investing.com",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-fall-alphabet-samsung-043113035.html",
+    "published_at": "2026-10-29T04:31:13+00:00",
+    "analyzed_at": "2026-10-29T05:23:15.986867+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.5945,
+      "positive": 0.0,
+      "neutral": 0.673,
+      "negative": 0.327
+    },
+    "quote": {
+      "last_price": 531.010009765625,
+      "previous_close": 532.6455
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "What Microsoft (MSFT) Said on Its Q1 Earnings Call",
+    "publisher": "MarketBeat",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-said-q1-earnings-040415977.html",
+    "published_at": "2026-10-29T04:04:15+00:00",
+    "analyzed_at": "2026-10-29T05:23:16.450504+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 531.010009765625,
+      "previous_close": 532.6455
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "CRWV, NBIS, IREN, APLD Stocks Drop After Microsoft Capex Falls Short On Delayed Third-Party Capacity",
+    "publisher": "Stocktwits",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/crwv-nbis-iren-apld-stocks-033548877.html",
+    "published_at": "2026-10-29T03:35:48+00:00",
+    "analyzed_at": "2026-10-29T05:23:17.272375+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.4588,
+      "positive": 0.0,
+      "neutral": 0.765,
+      "negative": 0.235
+    },
+    "quote": {
+      "last_price": 531.010009765625,
+      "previous_close": 532.6455
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Dow Jones Futures: Microsoft Rises, But Google, ServiceNow, Fortinet Dive On Earnings",
+    "publisher": "Investor's Business Daily",
+    "url": "https://finance.yahoo.com/m/6c0b166b-19af-3d40-b6ff-7c6d65d3c4da/dow-jones-futures%3A-microsoft.html",
+    "published_at": "2026-10-29T03:06:19+00:00",
+    "analyzed_at": "2026-10-29T05:23:17.824019+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 531.010009765625,
+      "previous_close": 532.6455
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Dow, S&P 500, Nasdaq Futures Mixed After Fed Holds Rates Steady: GOOG, GOOGL, IOVA, MSFT, NOW In Focus",
+    "publisher": "Stocktwits",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-nasdaq-futures-025932477.html",
+    "published_at": "2026-10-29T02:59:32+00:00",
+    "analyzed_at": "2026-10-29T05:23:18.302222+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 531.010009765625,
+      "previous_close": 532.6455
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Cash is king as investors draw new battle lines in AI spending boom",
+    "publisher": "Reuters",
+    "url": "https://finance.yahoo.com/technology/ai/articles/cash-king-investors-draw-battle-023355229.html",
+    "published_at": "2026-10-29T02:33:55+00:00",
+    "analyzed_at": "2026-10-29T05:23:18.979822+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.3818,
+      "positive": 0.0,
+      "neutral": 0.822,
+      "negative": 0.178
+    },
+    "quote": {
+      "last_price": 531.010009765625,
+      "previous_close": 532.6455
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Asian shares fall as Alphabet earnings miss drags Wall St futures lower",
+    "publisher": "Reuters",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/asian-shares-fall-alphabet-earnings-022830389.html",
+    "published_at": "2026-10-29T02:28:30+00:00",
+    "analyzed_at": "2026-10-29T05:23:19.478684+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.3182,
+      "positive": 0.14,
+      "neutral": 0.51,
+      "negative": 0.35
+    },
+    "quote": {
+      "last_price": 531.010009765625,
+      "previous_close": 532.6455
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Why Netflix reportedly walked away from Xbox licensing deal",
+    "publisher": "TheStreet",
+    "url": "https://finance.yahoo.com/media-advertising/articles/why-netflix-reportedly-walked-away-013700039.html",
+    "published_at": "2026-10-29T01:37:00+00:00",
+    "analyzed_at": "2026-10-29T05:23:20.303557+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 531.010009765625,
+      "previous_close": 532.6455
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Oracle vs. Palo Alto Networks: Which Tech Stock Is the Better Buy in 2026?",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-vs-palo-alto-networks-012701579.html",
+    "published_at": "2026-10-29T01:27:01+00:00",
+    "analyzed_at": "2026-10-29T05:23:20.783175+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.4404,
+      "positive": 0.182,
+      "neutral": 0.818,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 531.010009765625,
+      "previous_close": 532.6455
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "NiSource Inc (NI) (Q3 2026) Earnings Call Highlights: $40 Billion Capital Plan, Microsoft Deal ...",
+    "publisher": "GuruFocus.com",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/nisource-inc-ni-q3-2026-010812977.html",
+    "published_at": "2026-10-29T01:08:12+00:00",
+    "analyzed_at": "2026-10-29T05:23:21.177838+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 531.010009765625,
+      "previous_close": 532.6455
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "Elon Musk vs. Tesla? His Midterm Money Could Work Against His Own Cars",
+    "publisher": "Benzinga",
+    "url": "https://finance.yahoo.com/economy/policy/articles/elon-musk-vs-tesla-midterm-010409773.html",
+    "published_at": "2026-10-29T01:04:09+00:00",
+    "analyzed_at": "2026-10-29T05:23:22.153347+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 404.2200012207031,
+      "previous_close": 408.09
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "SpaceX Retreats As Russia's Putin Says This About Elon Musk",
+    "publisher": "Investor's Business Daily",
+    "url": "https://finance.yahoo.com/m/33f29059-f908-3ca5-8fbe-4fe10f1ee5dd/spacex-retreats-as-russia%27s.html",
+    "published_at": "2026-10-28T20:24:34+00:00",
+    "analyzed_at": "2026-10-29T05:23:22.797369+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 404.2200012207031,
+      "previous_close": 408.09
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "Neocloud Stocks Like CoreWeave Rebound Despite Elon Musk Predicting 'Guppy-Level Death'",
+    "publisher": "Investor's Business Daily",
+    "url": "https://finance.yahoo.com/m/6151cb22-1b1a-391b-a195-a7411fe60f0d/neocloud-stocks-like.html",
+    "published_at": "2026-10-28T20:17:50+00:00",
+    "analyzed_at": "2026-10-29T05:23:23.053072+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.34,
+      "positive": 0.162,
+      "neutral": 0.584,
+      "negative": 0.253
+    },
+    "quote": {
+      "last_price": 404.2200012207031,
+      "previous_close": 408.09
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "Elon Musk Says Neoclouds Face a \"Guppy Level\" Death. IREN Is Down 64% From Its High. Is He Talking About This Stock?",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-says-neoclouds-face-201500556.html",
+    "published_at": "2026-10-28T20:15:00+00:00",
+    "analyzed_at": "2026-10-29T05:23:23.354650+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.5994,
+      "positive": 0.0,
+      "neutral": 0.843,
+      "negative": 0.157
+    },
+    "quote": {
+      "last_price": 404.2200012207031,
+      "previous_close": 408.09
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "2 AI Stocks to Buy if the Market Sells Off Before Year-End",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/2-ai-stocks-buy-market-195700732.html",
+    "published_at": "2026-10-28T19:57:00+00:00",
+    "analyzed_at": "2026-10-29T05:23:23.612482+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 404.2200012207031,
+      "previous_close": 408.09
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "Top Stock Reports for Tesla, Netflix & American Express",
+    "publisher": "Zacks",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/top-stock-reports-tesla-netflix-190800305.html",
+    "published_at": "2026-10-28T19:08:00+00:00",
+    "analyzed_at": "2026-10-29T05:23:23.870812+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.2023,
+      "positive": 0.184,
+      "neutral": 0.816,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 404.2200012207031,
+      "previous_close": 408.09
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "Elon Musk once backed Buffett’s 5-minute fix for national debt: ‘This is the way’",
+    "publisher": "TheStreet",
+    "url": "https://finance.yahoo.com/economy/policy/articles/elon-musk-once-backed-buffett-184517477.html",
+    "published_at": "2026-10-28T18:45:17+00:00",
+    "analyzed_at": "2026-10-29T05:23:24.143947+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.34,
+      "positive": 0.071,
+      "neutral": 0.769,
+      "negative": 0.16
+    },
+    "quote": {
+      "last_price": 404.2200012207031,
+      "previous_close": 408.09
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "History Shows That Buying the Dip Can Yield Huge Profits. Consider Snapping Up These 3 $100+ Stocks Here.",
+    "publisher": "Barchart",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/history-shows-buying-dip-yield-183244020.html",
+    "published_at": "2026-10-28T18:32:44+00:00",
+    "analyzed_at": "2026-10-29T05:23:24.401154+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.6369,
+      "positive": 0.245,
+      "neutral": 0.755,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 404.2200012207031,
+      "previous_close": 408.09
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "SK Hynix Says Its Memory is Sold Out Until 2029",
+    "publisher": "Moby",
+    "url": "https://finance.yahoo.com/technology/articles/sk-hynix-says-memory-sold-180513906.html",
+    "published_at": "2026-10-28T18:05:13+00:00",
+    "analyzed_at": "2026-10-29T05:23:24.684339+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 404.2200012207031,
+      "previous_close": 408.09
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Steve Jobs' Son Says GLP-1 Weight Loss Drugs Could Be Among Most Important Medicines Ever, With Potential Impact on Cancer",
+    "publisher": "Benzinga",
+    "url": "https://finance.yahoo.com/healthcare/articles/steve-jobs-son-says-glp-233005833.html",
+    "published_at": "2026-10-29T23:30:05+00:00",
+    "analyzed_at": "2026-10-30T01:46:58.236471+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.6815,
+      "positive": 0.081,
+      "neutral": 0.659,
+      "negative": 0.26
+    },
+    "quote": {
+      "last_price": 348.9100036621094,
+      "previous_close": 345.7836
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Apple Stocks Rise 1.8% With a $900 MacBook Pricing Step",
+    "publisher": "GuruFocus.com",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stocks-rise-1-8-181300858.html",
+    "published_at": "2026-10-29T18:13:00+00:00",
+    "analyzed_at": "2026-10-30T01:46:58.636378+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 348.9100036621094,
+      "previous_close": 345.7836
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Apple's Q4 Earnings Loom: Buy or Sell AAPL Stock Ahead of Results?",
+    "publisher": "Zacks",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/apples-q4-earnings-loom-buy-173000032.html",
+    "published_at": "2026-10-29T17:30:00+00:00",
+    "analyzed_at": "2026-10-30T01:46:58.929993+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.2263,
+      "positive": 0.0,
+      "neutral": 0.853,
+      "negative": 0.147
+    },
+    "quote": {
+      "last_price": 348.9100036621094,
+      "previous_close": 345.7836
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Nvidia Is Getting Dangerously Close to Getting Surpassed by Apple in Market Cap. Here's the Better Growth Stock to Buy Now.",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-getting-dangerously-close-getting-165800696.html",
+    "published_at": "2026-10-29T16:58:00+00:00",
+    "analyzed_at": "2026-10-30T01:46:59.249569+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.3612,
+      "positive": 0.208,
+      "neutral": 0.679,
+      "negative": 0.113
+    },
+    "quote": {
+      "last_price": 348.9100036621094,
+      "previous_close": 345.7836
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Apple Unveils Its First-Ever Touchscreen MacBook Pro. Should Investors Be Concerned About the $2,899 Price Tag?",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/apple-unveils-first-ever-touchscreen-160630858.html",
+    "published_at": "2026-10-29T16:06:30+00:00",
+    "analyzed_at": "2026-10-30T01:46:59.535335+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 348.9100036621094,
+      "previous_close": 345.7836
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Walmart, Eli Lilly Join 38 Companies Opposing OKX-ICE Tokenized Stocks",
+    "publisher": "CryptoProwl",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/walmart-eli-lilly-join-38-152700201.html",
+    "published_at": "2026-10-29T15:27:00+00:00",
+    "analyzed_at": "2026-10-30T01:46:59.753409+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.296,
+      "positive": 0.196,
+      "neutral": 0.804,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 348.9100036621094,
+      "previous_close": 345.7836
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "What Volkswagen (VOW3) Said on Its Q3 Earnings Call",
+    "publisher": "MarketBeat",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/volkswagen-vow3-said-q3-earnings-140500389.html",
+    "published_at": "2026-10-29T14:05:00+00:00",
+    "analyzed_at": "2026-10-30T01:47:00.058001+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 348.9100036621094,
+      "previous_close": 345.7836
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "HPQ vs. AAPL: Which Computer Stock Offers Better Investment Potential?",
+    "publisher": "Zacks",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/hpq-vs-aapl-computer-stock-133300006.html",
+    "published_at": "2026-10-29T13:33:00+00:00",
+    "analyzed_at": "2026-10-30T01:47:00.354799+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.4404,
+      "positive": 0.244,
+      "neutral": 0.756,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 348.9100036621094,
+      "previous_close": 345.7836
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "QCOM Stock Earnings Preview: What to Expect From Qualcomm’s Q4 Report",
+    "publisher": "Barchart",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/qcom-stock-earnings-preview-expect-131334130.html",
+    "published_at": "2026-10-29T13:13:34+00:00",
+    "analyzed_at": "2026-10-30T01:47:00.575990+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 348.9100036621094,
+      "previous_close": 345.7836
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Amazon burns cash, Intel flags weak PC demand as AI boom's costs ripple across markets",
+    "publisher": "Reuters",
+    "url": "https://finance.yahoo.com/technology/articles/amazon-burns-cash-intel-flags-012823625.html",
+    "published_at": "2026-10-30T01:28:23+00:00",
+    "analyzed_at": "2026-10-30T01:47:01.477193+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.4019,
+      "positive": 0.094,
+      "neutral": 0.663,
+      "negative": 0.243
+    },
+    "quote": {
+      "last_price": 530.1400146484375,
+      "previous_close": 546.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Stock market today: Dow, S&P 500, Nasdaq slip as Alphabet stock sinks 12% and AI jitters return",
+    "publisher": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-october-29-dow-sp-500-nasdaq-alphabet-microsoft-earnings-130305714.html",
+    "published_at": "2026-10-30T01:22:46+00:00",
+    "analyzed_at": "2026-10-30T01:47:01.710310+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 530.1400146484375,
+      "previous_close": 546.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Microsoft's Windows sales fell 22% as PC prices climb",
+    "publisher": "TheStreet",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/microsofts-windows-sales-fell-22-011700184.html",
+    "published_at": "2026-10-30T01:17:00+00:00",
+    "analyzed_at": "2026-10-30T01:47:02.117280+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 530.1400146484375,
+      "previous_close": 546.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Review & Preview: Don’t Call It a Tech Wreck",
+    "publisher": "Barrons.com",
+    "url": "https://finance.yahoo.com/m/e95a0bef-0959-3cd2-acd2-e0018ddb54df/review-%26-preview%3A-don%E2%80%99t-call.html",
+    "published_at": "2026-10-29T23:55:00+00:00",
+    "analyzed_at": "2026-10-30T01:47:02.387586+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.4404,
+      "positive": 0.0,
+      "neutral": 0.734,
+      "negative": 0.266
+    },
+    "quote": {
+      "last_price": 530.1400146484375,
+      "previous_close": 546.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Cash is king, as investors draw new battle lines in AI spending boom",
+    "publisher": "Reuters",
+    "url": "https://finance.yahoo.com/technology/ai/articles/cash-king-investors-draw-battle-023355229.html",
+    "published_at": "2026-10-29T23:31:58+00:00",
+    "analyzed_at": "2026-10-30T01:47:02.846049+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.3818,
+      "positive": 0.0,
+      "neutral": 0.822,
+      "negative": 0.178
+    },
+    "quote": {
+      "last_price": 530.1400146484375,
+      "previous_close": 546.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Billionaire Bill Gates Just Issued a Blunt Warning About Artificial Intelligence",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/technology/ai/articles/billionaire-bill-gates-just-issued-222000497.html",
+    "published_at": "2026-10-29T22:20:00+00:00",
+    "analyzed_at": "2026-10-30T01:47:03.192629+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.1779,
+      "positive": 0.214,
+      "neutral": 0.621,
+      "negative": 0.166
+    },
+    "quote": {
+      "last_price": 530.1400146484375,
+      "previous_close": 546.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "IBM (IBM) Debuts AI Agent Security Controls For Hybrid Cloud",
+    "publisher": "Simply Wall St.",
+    "url": "https://finance.yahoo.com/technology/ai/articles/ibm-ibm-debuts-ai-agent-221557150.html",
+    "published_at": "2026-10-29T22:15:57+00:00",
+    "analyzed_at": "2026-10-30T01:47:03.595716+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.34,
+      "positive": 0.211,
+      "neutral": 0.789,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 530.1400146484375,
+      "previous_close": 546.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Stocks to Watch Recap: Alphabet, Amazon, Intel",
+    "publisher": "The Wall Street Journal",
+    "url": "https://finance.yahoo.com/m/7de736d5-8f05-3702-a25c-775cc4a35629/stocks-to-watch-recap%3A.html",
+    "published_at": "2026-10-29T22:04:17+00:00",
+    "analyzed_at": "2026-10-30T01:47:03.937754+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.1779,
+      "positive": 0.221,
+      "neutral": 0.779,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 530.1400146484375,
+      "previous_close": 546.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Does The Move In CrowdStrike Stock Change Anything?",
+    "publisher": "Trefis",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/does-move-crowdstrike-stock-change-214356936.html",
+    "published_at": "2026-10-29T21:43:56+00:00",
+    "analyzed_at": "2026-10-30T01:47:04.277291+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 530.1400146484375,
+      "previous_close": 546.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Big Tech Earnings Couldn’t Ignite Chip Stocks. What The Semis Need Now.",
+    "publisher": "Barrons.com",
+    "url": "https://finance.yahoo.com/m/792cbf7a-885c-3a76-8cf5-7e84ab8048cf/big-tech-earnings-couldn%E2%80%99t.html",
+    "published_at": "2026-10-29T21:40:00+00:00",
+    "analyzed_at": "2026-10-30T01:47:04.557935+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 530.1400146484375,
+      "previous_close": 546.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "How Much Anthropic Matters to SpaceX and Other Gems From SpaceX’s Filing",
+    "publisher": "Barrons.com",
+    "url": "https://finance.yahoo.com/m/c55955fb-2fe2-3d22-b550-e4153e867414/how-much-anthropic-matters-to.html",
+    "published_at": "2026-10-29T21:03:00+00:00",
+    "analyzed_at": "2026-10-30T01:47:05.663655+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0258,
+      "positive": 0.091,
+      "neutral": 0.909,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 403.29998779296875,
+      "previous_close": 402.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "Rivian Earnings Show There Is Still Life in the EV Market",
+    "publisher": "Barrons.com",
+    "url": "https://finance.yahoo.com/m/1a80829c-dd18-3b7c-9cb5-19f348c81f78/rivian-earnings-show-there-is.html",
+    "published_at": "2026-10-29T20:30:00+00:00",
+    "analyzed_at": "2026-10-30T01:47:06.012431+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 403.29998779296875,
+      "previous_close": 402.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "5 Best Autonomous Vehicle Stocks To Buy backed by Hedge Funds",
+    "publisher": "Insider Monkey",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-autonomous-vehicle-stocks-194343488.html",
+    "published_at": "2026-10-29T19:43:43+00:00",
+    "analyzed_at": "2026-10-30T01:47:06.447862+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.6486,
+      "positive": 0.371,
+      "neutral": 0.629,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 403.29998779296875,
+      "previous_close": 402.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "Elon Musk, crypto just placed huge midterm bets, and traders should pay attention",
+    "publisher": "TheStreet",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/elon-musk-crypto-just-placed-190644454.html",
+    "published_at": "2026-10-29T19:06:44+00:00",
+    "analyzed_at": "2026-10-30T01:47:06.848125+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.2263,
+      "positive": 0.156,
+      "neutral": 0.748,
+      "negative": 0.095
+    },
+    "quote": {
+      "last_price": 403.29998779296875,
+      "previous_close": 402.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "Barclays sees major Tesla upside for retirement investors",
+    "publisher": "TheStreet",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/barclays-sees-major-tesla-upside-174700121.html",
+    "published_at": "2026-10-29T17:47:00+00:00",
+    "analyzed_at": "2026-10-30T01:47:07.088776+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 403.29998779296875,
+      "previous_close": 402.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "Musk: Robot RAM Needs “Will Exceed Everything Else on Earth.” What That Means for Micron",
+    "publisher": "TIKR",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/musk-robot-ram-needs-exceed-173845100.html",
+    "published_at": "2026-10-29T17:38:45+00:00",
+    "analyzed_at": "2026-10-30T01:47:07.388999+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 403.29998779296875,
+      "previous_close": 402.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "Tesla Just Gained 13% in a Month: Take Profits, or Buy More?",
+    "publisher": "TIKR",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-just-gained-13-month-173432877.html",
+    "published_at": "2026-10-29T17:34:32+00:00",
+    "analyzed_at": "2026-10-30T01:47:07.611306+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.6705,
+      "positive": 0.355,
+      "neutral": 0.645,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 403.29998779296875,
+      "previous_close": 402.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "Founder-Led Giants Redefining Technology and Global Market Growth",
+    "publisher": "Zacks",
+    "url": "https://finance.yahoo.com/technology/articles/founder-led-giants-redefining-technology-173300946.html",
+    "published_at": "2026-10-29T17:33:00+00:00",
+    "analyzed_at": "2026-10-30T01:47:07.875286+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.3818,
+      "positive": 0.271,
+      "neutral": 0.729,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 403.29998779296875,
+      "previous_close": 402.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "Tesla Stock Gets Dragged Down by Alphabet’s Misery",
+    "publisher": "Barrons.com",
+    "url": "https://finance.yahoo.com/m/538805bb-efe9-3dce-af1e-783f67bd3993/tesla-stock-gets-dragged-down.html",
+    "published_at": "2026-10-29T15:39:00+00:00",
+    "analyzed_at": "2026-10-30T01:47:08.105546+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.5994,
+      "positive": 0.0,
+      "neutral": 0.55,
+      "negative": 0.45
+    },
+    "quote": {
+      "last_price": 403.29998779296875,
+      "previous_close": 402.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Amazon burns cash, Intel flags weak PC demand as AI boom's costs ripple across markets",
+    "publisher": "Reuters",
+    "url": "https://finance.yahoo.com/technology/articles/amazon-burns-cash-intel-flags-012823625.html",
+    "published_at": "2026-10-30T01:28:23+00:00",
+    "analyzed_at": "2026-10-30T02:04:58.837847+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.4019,
+      "positive": 0.094,
+      "neutral": 0.663,
+      "negative": 0.243
+    },
+    "quote": {
+      "last_price": 530.1400146484375,
+      "previous_close": 546.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Stock market today: Dow, S&P 500, Nasdaq slip as Alphabet stock sinks 12% and AI jitters return",
+    "publisher": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-october-29-dow-sp-500-nasdaq-alphabet-microsoft-earnings-130305714.html",
+    "published_at": "2026-10-30T01:22:46+00:00",
+    "analyzed_at": "2026-10-30T02:04:59.235534+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 530.1400146484375,
+      "previous_close": 546.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Microsoft's Windows sales fell 22% as PC prices climb",
+    "publisher": "TheStreet",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/microsofts-windows-sales-fell-22-011700184.html",
+    "published_at": "2026-10-30T01:17:00+00:00",
+    "analyzed_at": "2026-10-30T02:04:59.623658+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 530.1400146484375,
+      "previous_close": 546.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Review & Preview: Don’t Call It a Tech Wreck",
+    "publisher": "Barrons.com",
+    "url": "https://finance.yahoo.com/m/e95a0bef-0959-3cd2-acd2-e0018ddb54df/review-%26-preview%3A-don%E2%80%99t-call.html",
+    "published_at": "2026-10-29T23:55:00+00:00",
+    "analyzed_at": "2026-10-30T02:05:00.021768+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.4404,
+      "positive": 0.0,
+      "neutral": 0.734,
+      "negative": 0.266
+    },
+    "quote": {
+      "last_price": 530.1400146484375,
+      "previous_close": 546.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Cash is king, as investors draw new battle lines in AI spending boom",
+    "publisher": "Reuters",
+    "url": "https://finance.yahoo.com/technology/ai/articles/cash-king-investors-draw-battle-023355229.html",
+    "published_at": "2026-10-29T23:31:58+00:00",
+    "analyzed_at": "2026-10-30T02:05:00.332121+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.3818,
+      "positive": 0.0,
+      "neutral": 0.822,
+      "negative": 0.178
+    },
+    "quote": {
+      "last_price": 530.1400146484375,
+      "previous_close": 546.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Billionaire Bill Gates Just Issued a Blunt Warning About Artificial Intelligence",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/technology/ai/articles/billionaire-bill-gates-just-issued-222000497.html",
+    "published_at": "2026-10-29T22:20:00+00:00",
+    "analyzed_at": "2026-10-30T02:05:00.679989+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.1779,
+      "positive": 0.214,
+      "neutral": 0.621,
+      "negative": 0.166
+    },
+    "quote": {
+      "last_price": 530.1400146484375,
+      "previous_close": 546.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "IBM (IBM) Debuts AI Agent Security Controls For Hybrid Cloud",
+    "publisher": "Simply Wall St.",
+    "url": "https://finance.yahoo.com/technology/ai/articles/ibm-ibm-debuts-ai-agent-221557150.html",
+    "published_at": "2026-10-29T22:15:57+00:00",
+    "analyzed_at": "2026-10-30T02:05:01.023230+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.34,
+      "positive": 0.211,
+      "neutral": 0.789,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 530.1400146484375,
+      "previous_close": 546.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Stocks to Watch Recap: Alphabet, Amazon, Intel",
+    "publisher": "The Wall Street Journal",
+    "url": "https://finance.yahoo.com/m/7de736d5-8f05-3702-a25c-775cc4a35629/stocks-to-watch-recap%3A.html",
+    "published_at": "2026-10-29T22:04:17+00:00",
+    "analyzed_at": "2026-10-30T02:05:01.411562+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.1779,
+      "positive": 0.221,
+      "neutral": 0.779,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 530.1400146484375,
+      "previous_close": 546.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Does The Move In CrowdStrike Stock Change Anything?",
+    "publisher": "Trefis",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/does-move-crowdstrike-stock-change-214356936.html",
+    "published_at": "2026-10-29T21:43:56+00:00",
+    "analyzed_at": "2026-10-30T02:05:01.755078+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 530.1400146484375,
+      "previous_close": 546.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Big Tech Earnings Couldn’t Ignite Chip Stocks. What The Semis Need Now.",
+    "publisher": "Barrons.com",
+    "url": "https://finance.yahoo.com/m/792cbf7a-885c-3a76-8cf5-7e84ab8048cf/big-tech-earnings-couldn%E2%80%99t.html",
+    "published_at": "2026-10-29T21:40:00+00:00",
+    "analyzed_at": "2026-10-30T02:05:02.178746+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 530.1400146484375,
+      "previous_close": 546.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "How Much Anthropic Matters to SpaceX and Other Gems From SpaceX’s Filing",
+    "publisher": "Barrons.com",
+    "url": "https://finance.yahoo.com/m/c55955fb-2fe2-3d22-b550-e4153e867414/how-much-anthropic-matters-to.html",
+    "published_at": "2026-10-29T21:03:00+00:00",
+    "analyzed_at": "2026-10-30T02:05:03.724502+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0258,
+      "positive": 0.091,
+      "neutral": 0.909,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 403.29998779296875,
+      "previous_close": 402.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "Rivian Earnings Show There Is Still Life in the EV Market",
+    "publisher": "Barrons.com",
+    "url": "https://finance.yahoo.com/m/1a80829c-dd18-3b7c-9cb5-19f348c81f78/rivian-earnings-show-there-is.html",
+    "published_at": "2026-10-29T20:30:00+00:00",
+    "analyzed_at": "2026-10-30T02:05:04.111423+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 403.29998779296875,
+      "previous_close": 402.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "5 Best Autonomous Vehicle Stocks To Buy backed by Hedge Funds",
+    "publisher": "Insider Monkey",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-autonomous-vehicle-stocks-194343488.html",
+    "published_at": "2026-10-29T19:43:43+00:00",
+    "analyzed_at": "2026-10-30T02:05:04.425001+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.6486,
+      "positive": 0.371,
+      "neutral": 0.629,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 403.29998779296875,
+      "previous_close": 402.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "Elon Musk, crypto just placed huge midterm bets, and traders should pay attention",
+    "publisher": "TheStreet",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/elon-musk-crypto-just-placed-190644454.html",
+    "published_at": "2026-10-29T19:06:44+00:00",
+    "analyzed_at": "2026-10-30T02:05:04.821824+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.2263,
+      "positive": 0.156,
+      "neutral": 0.748,
+      "negative": 0.095
+    },
+    "quote": {
+      "last_price": 403.29998779296875,
+      "previous_close": 402.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "Barclays sees major Tesla upside for retirement investors",
+    "publisher": "TheStreet",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/barclays-sees-major-tesla-upside-174700121.html",
+    "published_at": "2026-10-29T17:47:00+00:00",
+    "analyzed_at": "2026-10-30T02:05:05.112307+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 403.29998779296875,
+      "previous_close": 402.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "Musk: Robot RAM Needs “Will Exceed Everything Else on Earth.” What That Means for Micron",
+    "publisher": "TIKR",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/musk-robot-ram-needs-exceed-173845100.html",
+    "published_at": "2026-10-29T17:38:45+00:00",
+    "analyzed_at": "2026-10-30T02:05:05.529718+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 403.29998779296875,
+      "previous_close": 402.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "Tesla Just Gained 13% in a Month: Take Profits, or Buy More?",
+    "publisher": "TIKR",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-just-gained-13-month-173432877.html",
+    "published_at": "2026-10-29T17:34:32+00:00",
+    "analyzed_at": "2026-10-30T02:05:05.850841+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.6705,
+      "positive": 0.355,
+      "neutral": 0.645,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 403.29998779296875,
+      "previous_close": 402.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "Founder-Led Giants Redefining Technology and Global Market Growth",
+    "publisher": "Zacks",
+    "url": "https://finance.yahoo.com/technology/articles/founder-led-giants-redefining-technology-173300946.html",
+    "published_at": "2026-10-29T17:33:00+00:00",
+    "analyzed_at": "2026-10-30T02:05:06.278418+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.3818,
+      "positive": 0.271,
+      "neutral": 0.729,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 403.29998779296875,
+      "previous_close": 402.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "Tesla Stock Gets Dragged Down by Alphabet’s Misery",
+    "publisher": "Barrons.com",
+    "url": "https://finance.yahoo.com/m/538805bb-efe9-3dce-af1e-783f67bd3993/tesla-stock-gets-dragged-down.html",
+    "published_at": "2026-10-29T15:39:00+00:00",
+    "analyzed_at": "2026-10-30T02:05:06.673530+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.5994,
+      "positive": 0.0,
+      "neutral": 0.55,
+      "negative": 0.45
+    },
+    "quote": {
+      "last_price": 403.29998779296875,
+      "previous_close": 402.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "Walmart, Eli Lilly Join 38 Companies Opposing OKX-ICE Tokenized Stocks",
+    "publisher": "CryptoProwl",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/walmart-eli-lilly-join-38-152700201.html",
+    "published_at": "2026-10-29T15:27:00+00:00",
+    "analyzed_at": "2026-10-30T02:05:07.090174+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.296,
+      "positive": 0.196,
+      "neutral": 0.804,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 403.29998779296875,
+      "previous_close": 402.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Steve Jobs' Son Says GLP-1 Weight Loss Drugs Could Be Among Most Important Medicines Ever, With Potential Impact on Cancer",
+    "publisher": "Benzinga",
+    "url": "https://finance.yahoo.com/healthcare/articles/steve-jobs-son-says-glp-233005833.html",
+    "published_at": "2026-10-29T23:30:05+00:00",
+    "analyzed_at": "2026-10-30T02:15:23.929676+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.6815,
+      "positive": 0.081,
+      "neutral": 0.659,
+      "negative": 0.26
+    },
+    "quote": {
+      "last_price": 348.9100036621094,
+      "previous_close": 345.7836
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Apple Stocks Rise 1.8% With a $900 MacBook Pricing Step",
+    "publisher": "GuruFocus.com",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stocks-rise-1-8-181300858.html",
+    "published_at": "2026-10-29T18:13:00+00:00",
+    "analyzed_at": "2026-10-30T02:15:24.179859+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 348.9100036621094,
+      "previous_close": 345.7836
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Apple's Q4 Earnings Loom: Buy or Sell AAPL Stock Ahead of Results?",
+    "publisher": "Zacks",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/apples-q4-earnings-loom-buy-173000032.html",
+    "published_at": "2026-10-29T17:30:00+00:00",
+    "analyzed_at": "2026-10-30T02:15:24.582530+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.2263,
+      "positive": 0.0,
+      "neutral": 0.853,
+      "negative": 0.147
+    },
+    "quote": {
+      "last_price": 348.9100036621094,
+      "previous_close": 345.7836
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Nvidia Is Getting Dangerously Close to Getting Surpassed by Apple in Market Cap. Here's the Better Growth Stock to Buy Now.",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-getting-dangerously-close-getting-165800696.html",
+    "published_at": "2026-10-29T16:58:00+00:00",
+    "analyzed_at": "2026-10-30T02:15:25.007206+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.3612,
+      "positive": 0.208,
+      "neutral": 0.679,
+      "negative": 0.113
+    },
+    "quote": {
+      "last_price": 348.9100036621094,
+      "previous_close": 345.7836
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Apple Unveils Its First-Ever Touchscreen MacBook Pro. Should Investors Be Concerned About the $2,899 Price Tag?",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/apple-unveils-first-ever-touchscreen-160630858.html",
+    "published_at": "2026-10-29T16:06:30+00:00",
+    "analyzed_at": "2026-10-30T02:15:25.418447+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 348.9100036621094,
+      "previous_close": 345.7836
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Walmart, Eli Lilly Join 38 Companies Opposing OKX-ICE Tokenized Stocks",
+    "publisher": "CryptoProwl",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/walmart-eli-lilly-join-38-152700201.html",
+    "published_at": "2026-10-29T15:27:00+00:00",
+    "analyzed_at": "2026-10-30T02:15:25.811476+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.296,
+      "positive": 0.196,
+      "neutral": 0.804,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 348.9100036621094,
+      "previous_close": 345.7836
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "What Volkswagen (VOW3) Said on Its Q3 Earnings Call",
+    "publisher": "MarketBeat",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/volkswagen-vow3-said-q3-earnings-140500389.html",
+    "published_at": "2026-10-29T14:05:00+00:00",
+    "analyzed_at": "2026-10-30T02:15:26.237320+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 348.9100036621094,
+      "previous_close": 345.7836
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "HPQ vs. AAPL: Which Computer Stock Offers Better Investment Potential?",
+    "publisher": "Zacks",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/hpq-vs-aapl-computer-stock-133300006.html",
+    "published_at": "2026-10-29T13:33:00+00:00",
+    "analyzed_at": "2026-10-30T02:15:26.622753+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.4404,
+      "positive": 0.244,
+      "neutral": 0.756,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 348.9100036621094,
+      "previous_close": 345.7836
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "QCOM Stock Earnings Preview: What to Expect From Qualcomm’s Q4 Report",
+    "publisher": "Barchart",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/qcom-stock-earnings-preview-expect-131334130.html",
+    "published_at": "2026-10-29T13:13:34+00:00",
+    "analyzed_at": "2026-10-30T02:15:27.041360+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 348.9100036621094,
+      "previous_close": 345.7836
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Amazon burns cash, Intel flags weak PC demand as AI boom's costs ripple across markets",
+    "publisher": "Reuters",
+    "url": "https://finance.yahoo.com/technology/articles/amazon-burns-cash-intel-flags-012823625.html",
+    "published_at": "2026-10-30T01:28:23+00:00",
+    "analyzed_at": "2026-10-30T02:15:28.301557+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.4019,
+      "positive": 0.094,
+      "neutral": 0.663,
+      "negative": 0.243
+    },
+    "quote": {
+      "last_price": 530.1400146484375,
+      "previous_close": 546.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Stock market today: Dow, S&P 500, Nasdaq slip as Alphabet stock sinks 12% and AI jitters return",
+    "publisher": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-october-29-dow-sp-500-nasdaq-alphabet-microsoft-earnings-130305714.html",
+    "published_at": "2026-10-30T01:22:46+00:00",
+    "analyzed_at": "2026-10-30T02:15:28.664451+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 530.1400146484375,
+      "previous_close": 546.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Microsoft's Windows sales fell 22% as PC prices climb",
+    "publisher": "TheStreet",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/microsofts-windows-sales-fell-22-011700184.html",
+    "published_at": "2026-10-30T01:17:00+00:00",
+    "analyzed_at": "2026-10-30T02:15:28.974957+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 530.1400146484375,
+      "previous_close": 546.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Review & Preview: Don’t Call It a Tech Wreck",
+    "publisher": "Barrons.com",
+    "url": "https://finance.yahoo.com/m/e95a0bef-0959-3cd2-acd2-e0018ddb54df/review-%26-preview%3A-don%E2%80%99t-call.html",
+    "published_at": "2026-10-29T23:55:00+00:00",
+    "analyzed_at": "2026-10-30T02:15:29.285642+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.4404,
+      "positive": 0.0,
+      "neutral": 0.734,
+      "negative": 0.266
+    },
+    "quote": {
+      "last_price": 530.1400146484375,
+      "previous_close": 546.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Cash is king, as investors draw new battle lines in AI spending boom",
+    "publisher": "Reuters",
+    "url": "https://finance.yahoo.com/technology/ai/articles/cash-king-investors-draw-battle-023355229.html",
+    "published_at": "2026-10-29T23:31:58+00:00",
+    "analyzed_at": "2026-10-30T02:15:29.595844+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.3818,
+      "positive": 0.0,
+      "neutral": 0.822,
+      "negative": 0.178
+    },
+    "quote": {
+      "last_price": 530.1400146484375,
+      "previous_close": 546.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Billionaire Bill Gates Just Issued a Blunt Warning About Artificial Intelligence",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/technology/ai/articles/billionaire-bill-gates-just-issued-222000497.html",
+    "published_at": "2026-10-29T22:20:00+00:00",
+    "analyzed_at": "2026-10-30T02:15:29.904442+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.1779,
+      "positive": 0.214,
+      "neutral": 0.621,
+      "negative": 0.166
+    },
+    "quote": {
+      "last_price": 530.1400146484375,
+      "previous_close": 546.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "IBM (IBM) Debuts AI Agent Security Controls For Hybrid Cloud",
+    "publisher": "Simply Wall St.",
+    "url": "https://finance.yahoo.com/technology/ai/articles/ibm-ibm-debuts-ai-agent-221557150.html",
+    "published_at": "2026-10-29T22:15:57+00:00",
+    "analyzed_at": "2026-10-30T02:15:30.199845+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.34,
+      "positive": 0.211,
+      "neutral": 0.789,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 530.1400146484375,
+      "previous_close": 546.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Stocks to Watch Recap: Alphabet, Amazon, Intel",
+    "publisher": "The Wall Street Journal",
+    "url": "https://finance.yahoo.com/m/7de736d5-8f05-3702-a25c-775cc4a35629/stocks-to-watch-recap%3A.html",
+    "published_at": "2026-10-29T22:04:17+00:00",
+    "analyzed_at": "2026-10-30T02:15:30.609251+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.1779,
+      "positive": 0.221,
+      "neutral": 0.779,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 530.1400146484375,
+      "previous_close": 546.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Does The Move In CrowdStrike Stock Change Anything?",
+    "publisher": "Trefis",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/does-move-crowdstrike-stock-change-214356936.html",
+    "published_at": "2026-10-29T21:43:56+00:00",
+    "analyzed_at": "2026-10-30T02:15:31.022923+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 530.1400146484375,
+      "previous_close": 546.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Big Tech Earnings Couldn’t Ignite Chip Stocks. What The Semis Need Now.",
+    "publisher": "Barrons.com",
+    "url": "https://finance.yahoo.com/m/792cbf7a-885c-3a76-8cf5-7e84ab8048cf/big-tech-earnings-couldn%E2%80%99t.html",
+    "published_at": "2026-10-29T21:40:00+00:00",
+    "analyzed_at": "2026-10-30T02:15:31.429529+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 530.1400146484375,
+      "previous_close": 546.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "How Much Anthropic Matters to SpaceX and Other Gems From SpaceX’s Filing",
+    "publisher": "Barrons.com",
+    "url": "https://finance.yahoo.com/m/c55955fb-2fe2-3d22-b550-e4153e867414/how-much-anthropic-matters-to.html",
+    "published_at": "2026-10-29T21:03:00+00:00",
+    "analyzed_at": "2026-10-30T02:15:32.476828+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0258,
+      "positive": 0.091,
+      "neutral": 0.909,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 403.29998779296875,
+      "previous_close": 402.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "Rivian Earnings Show There Is Still Life in the EV Market",
+    "publisher": "Barrons.com",
+    "url": "https://finance.yahoo.com/m/1a80829c-dd18-3b7c-9cb5-19f348c81f78/rivian-earnings-show-there-is.html",
+    "published_at": "2026-10-29T20:30:00+00:00",
+    "analyzed_at": "2026-10-30T02:15:32.774948+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 403.29998779296875,
+      "previous_close": 402.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "5 Best Autonomous Vehicle Stocks To Buy backed by Hedge Funds",
+    "publisher": "Insider Monkey",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-autonomous-vehicle-stocks-194343488.html",
+    "published_at": "2026-10-29T19:43:43+00:00",
+    "analyzed_at": "2026-10-30T02:15:33.076537+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.6486,
+      "positive": 0.371,
+      "neutral": 0.629,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 403.29998779296875,
+      "previous_close": 402.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "Elon Musk, crypto just placed huge midterm bets, and traders should pay attention",
+    "publisher": "TheStreet",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/elon-musk-crypto-just-placed-190644454.html",
+    "published_at": "2026-10-29T19:06:44+00:00",
+    "analyzed_at": "2026-10-30T02:15:33.417680+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.2263,
+      "positive": 0.156,
+      "neutral": 0.748,
+      "negative": 0.095
+    },
+    "quote": {
+      "last_price": 403.29998779296875,
+      "previous_close": 402.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "Barclays sees major Tesla upside for retirement investors",
+    "publisher": "TheStreet",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/barclays-sees-major-tesla-upside-174700121.html",
+    "published_at": "2026-10-29T17:47:00+00:00",
+    "analyzed_at": "2026-10-30T02:15:33.661411+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 403.29998779296875,
+      "previous_close": 402.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "Musk: Robot RAM Needs “Will Exceed Everything Else on Earth.” What That Means for Micron",
+    "publisher": "TIKR",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/musk-robot-ram-needs-exceed-173845100.html",
+    "published_at": "2026-10-29T17:38:45+00:00",
+    "analyzed_at": "2026-10-30T02:15:33.902910+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 403.29998779296875,
+      "previous_close": 402.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "Tesla Just Gained 13% in a Month: Take Profits, or Buy More?",
+    "publisher": "TIKR",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-just-gained-13-month-173432877.html",
+    "published_at": "2026-10-29T17:34:32+00:00",
+    "analyzed_at": "2026-10-30T02:15:34.211344+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.6705,
+      "positive": 0.355,
+      "neutral": 0.645,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 403.29998779296875,
+      "previous_close": 402.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "Founder-Led Giants Redefining Technology and Global Market Growth",
+    "publisher": "Zacks",
+    "url": "https://finance.yahoo.com/technology/articles/founder-led-giants-redefining-technology-173300946.html",
+    "published_at": "2026-10-29T17:33:00+00:00",
+    "analyzed_at": "2026-10-30T02:15:34.600402+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.3818,
+      "positive": 0.271,
+      "neutral": 0.729,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 403.29998779296875,
+      "previous_close": 402.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "Tesla Stock Gets Dragged Down by Alphabet’s Misery",
+    "publisher": "Barrons.com",
+    "url": "https://finance.yahoo.com/m/538805bb-efe9-3dce-af1e-783f67bd3993/tesla-stock-gets-dragged-down.html",
+    "published_at": "2026-10-29T15:39:00+00:00",
+    "analyzed_at": "2026-10-30T02:15:35.029581+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.5994,
+      "positive": 0.0,
+      "neutral": 0.55,
+      "negative": 0.45
+    },
+    "quote": {
+      "last_price": 403.29998779296875,
+      "previous_close": 402.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Jim Cramer praises Broadcom and recommends buying another iconic stock",
+    "publisher": "TheStreet",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-praises-broadcom-recommends-024700890.html",
+    "published_at": "2026-10-30T02:47:00+00:00",
+    "analyzed_at": "2026-10-30T04:29:54.742666+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.6486,
+      "positive": 0.398,
+      "neutral": 0.602,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 348.9100036621094,
+      "previous_close": 345.7836
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Ahead of Apple Earnings, Here's What Barchart Data Says Comes Next for AAPL Stock",
+    "publisher": "Barchart",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/ahead-apple-earnings-heres-barchart-205107697.html",
+    "published_at": "2026-10-29T20:51:07+00:00",
+    "analyzed_at": "2026-10-30T04:29:56.710779+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 348.9100036621094,
+      "previous_close": 345.7836
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "MoneyMasters Podcast 10-29-26- AI Bubble Warning - Why Larry McDonald Sees a 20-30% Market Crash Risk",
+    "publisher": "MoneyShow",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/moneymasters-podcast-10-29-26-163200383.html",
+    "published_at": "2026-10-29T16:32:00+00:00",
+    "analyzed_at": "2026-10-30T04:29:58.235613+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.7351,
+      "positive": 0.0,
+      "neutral": 0.644,
+      "negative": 0.356
+    },
+    "quote": {
+      "last_price": 348.9100036621094,
+      "previous_close": 345.7836
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Microsoft (MSFT) Stock Shrugs Off Q1 Earnings As AI Spending Looms",
+    "publisher": "Simply Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-stock-shrugs-off-032056445.html",
+    "published_at": "2026-10-30T03:20:56+00:00",
+    "analyzed_at": "2026-10-30T04:30:00.075018+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.1531,
+      "positive": 0.0,
+      "neutral": 0.862,
+      "negative": 0.138
+    },
+    "quote": {
+      "last_price": 530.1400146484375,
+      "previous_close": 546.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Cramer Calls Microsoft a Buy, Says Alphabet Carries Too Much Baggage",
+    "publisher": "BeInCrypto",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/cramer-calls-microsoft-buy-says-015016030.html",
+    "published_at": "2026-10-30T01:50:16+00:00",
+    "analyzed_at": "2026-10-30T04:30:00.596871+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 530.1400146484375,
+      "previous_close": 546.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "Tesla-SpaceX Merger ‘Does Make Strategic Sense,’ Analyst Says — But SpaceX Needs Nearly 2x The Growth",
+    "publisher": "Stocktwits",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-merger-does-strategic-024446546.html",
+    "published_at": "2026-10-30T02:44:46+00:00",
+    "analyzed_at": "2026-10-30T04:30:04.057959+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.5267,
+      "positive": 0.185,
+      "neutral": 0.815,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 403.29998779296875,
+      "previous_close": 402.3
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Why Did AAPL, MSFT, AMC Stocks Surge To 52-Week Highs?",
+    "publisher": "Stocktwits",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/why-did-aapl-msft-amc-054844402.html",
+    "published_at": "2026-11-05T05:48:44+00:00",
+    "analyzed_at": "2026-11-05T06:51:13.483650+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 349.510009765625,
+      "previous_close": 330.28
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Dow Jones Futures Rise, Techs Fall; Apple, Microsoft, Amazon Flash Buy Signals In Postelection Rally",
+    "publisher": "Investor's Business Daily",
+    "url": "https://finance.yahoo.com/m/a147bf9a-4218-3171-97a4-fb80fda211eb/dow-jones-futures-rise%2C-techs.html",
+    "published_at": "2026-11-05T04:04:28+00:00",
+    "analyzed_at": "2026-11-05T06:51:16.684391+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.1779,
+      "positive": 0.108,
+      "neutral": 0.892,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 349.510009765625,
+      "previous_close": 330.28
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "The Dow’s Big Winners Today",
+    "publisher": "The Wall Street Journal",
+    "url": "https://finance.yahoo.com/m/38b7f7a9-4dc7-32b3-8cb1-4d7a5f3fb683/the-dow%E2%80%99s-big-winners-today.html",
+    "published_at": "2026-11-04T23:45:02+00:00",
+    "analyzed_at": "2026-11-05T06:51:17.538301+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.4767,
+      "positive": 0.437,
+      "neutral": 0.563,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 349.510009765625,
+      "previous_close": 330.28
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "S&P 500, Nasdaq Surge Ahead After Democratic Sweep, Dow Jumps To One-Year High On Lower Oil — AAPL, SNAP, INTC, CRWV, QCOM In Focus",
+    "publisher": "Stocktwits",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-surge-ahead-233233121.html",
+    "published_at": "2026-11-04T23:32:33+00:00",
+    "analyzed_at": "2026-11-05T06:51:18.141348+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.296,
+      "positive": 0.0,
+      "neutral": 0.913,
+      "negative": 0.087
+    },
+    "quote": {
+      "last_price": 349.510009765625,
+      "previous_close": 330.28
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Apple CEO Says Memory Prices Are ‘Unprecedented’ and Could Keep Climbing — iPhone, Mac and iPad Costs Face Fresh Pressure After Recent Price Hikes",
+    "publisher": "Benzinga",
+    "url": "https://finance.yahoo.com/technology/articles/apple-ceo-says-memory-prices-233012502.html",
+    "published_at": "2026-11-04T23:30:12+00:00",
+    "analyzed_at": "2026-11-05T06:51:19.150661+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0258,
+      "positive": 0.087,
+      "neutral": 0.83,
+      "negative": 0.083
+    },
+    "quote": {
+      "last_price": 349.510009765625,
+      "previous_close": 330.28
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Why an equal-weight S&P 500 fund can reduce Big Tech risk",
+    "publisher": "TheStreet",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/why-equal-weight-p-500-225408418.html",
+    "published_at": "2026-11-04T22:54:08+00:00",
+    "analyzed_at": "2026-11-05T06:51:20.114591+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.2732,
+      "positive": 0.0,
+      "neutral": 0.826,
+      "negative": 0.174
+    },
+    "quote": {
+      "last_price": 349.510009765625,
+      "previous_close": 330.28
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Qualcomm’s Stock Falls After It Warns Chip Margins Are Getting Squeezed",
+    "publisher": "Barrons.com",
+    "url": "https://finance.yahoo.com/m/1c74714d-b3e8-378c-98a9-4f7059eb768b/qualcomm%E2%80%99s-stock-falls-after.html",
+    "published_at": "2026-11-04T22:27:00+00:00",
+    "analyzed_at": "2026-11-05T06:51:21.542463+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.1027,
+      "positive": 0.0,
+      "neutral": 0.877,
+      "negative": 0.123
+    },
+    "quote": {
+      "last_price": 349.510009765625,
+      "previous_close": 330.28
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Apple Reportedly Tightens The Belt On Employee AI Budgets Amid Cost-Cutting Drive",
+    "publisher": "Stocktwits",
+    "url": "https://finance.yahoo.com/technology/ai/articles/apple-reportedly-tightens-belt-employee-213525322.html",
+    "published_at": "2026-11-04T21:35:25+00:00",
+    "analyzed_at": "2026-11-05T06:51:21.887521+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 349.510009765625,
+      "previous_close": 330.28
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Arm stock slips after hours as lack of blowout guidance offsets quarterly results",
+    "publisher": "Investing.com",
+    "url": "https://finance.yahoo.com/technology/ai/articles/arm-stock-slips-hours-lack-213203690.html",
+    "published_at": "2026-11-04T21:32:03+00:00",
+    "analyzed_at": "2026-11-05T06:51:22.304338+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.3182,
+      "positive": 0.0,
+      "neutral": 0.839,
+      "negative": 0.161
+    },
+    "quote": {
+      "last_price": 349.510009765625,
+      "previous_close": 330.28
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "AAPL",
+    "company": "Apple Inc.",
+    "title": "Earnings live updates: Cava stock falls after cyclospora outbreak dented Q3 results",
+    "publisher": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/live/earnings-live-updates-apple-palantir-roku-and-more-212856249.html",
+    "published_at": "2026-11-04T21:31:23+00:00",
+    "analyzed_at": "2026-11-05T06:51:22.703525+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 349.510009765625,
+      "previous_close": 330.28
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Microsoft declines Nscale Texas expansion ahead of $35 bln IPO - report",
+    "publisher": "Investing.com",
+    "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-declines-nscale-texas-expansion-062524546.html",
+    "published_at": "2026-11-05T06:25:24+00:00",
+    "analyzed_at": "2026-11-05T06:51:24.653321+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 555.7999877929688,
+      "previous_close": 517.54
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Microsoft (MSFT) Stock Could Be Undervalued After Its 74% Five Year Run",
+    "publisher": "Simply Wall St.",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-stock-could-undervalued-052250126.html",
+    "published_at": "2026-11-05T05:22:50+00:00",
+    "analyzed_at": "2026-11-05T06:51:25.276849+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 555.7999877929688,
+      "previous_close": 517.54
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "IonQ vs. SoundHound AI: Which Technology Stock Is a Better Buy for 2027?",
+    "publisher": "Motley Fool",
+    "url": "https://finance.yahoo.com/technology/ai/articles/ionq-vs-soundhound-ai-technology-045001417.html",
+    "published_at": "2026-11-05T04:50:01+00:00",
+    "analyzed_at": "2026-11-05T06:51:25.477541+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.4404,
+      "positive": 0.195,
+      "neutral": 0.805,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 555.7999877929688,
+      "previous_close": 517.54
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Yealink Brings Global Industry Leaders Together to Shape the Future of AI-Powered Workplaces",
+    "publisher": "PR Newswire",
+    "url": "https://finance.yahoo.com/technology/ai/articles/yealink-brings-global-industry-leaders-041500698.html",
+    "published_at": "2026-11-05T04:15:00+00:00",
+    "analyzed_at": "2026-11-05T06:51:25.656792+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 555.7999877929688,
+      "previous_close": 517.54
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Yealink Brings Global Industry Leaders Together to Shape the Future of AI-Powered Workplaces",
+    "publisher": "PR Newswire",
+    "url": "https://finance.yahoo.com/technology/ai/articles/yealink-brings-global-industry-leaders-040400629.html",
+    "published_at": "2026-11-05T04:04:00+00:00",
+    "analyzed_at": "2026-11-05T06:51:25.990324+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 555.7999877929688,
+      "previous_close": 517.54
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Yealink Brings Global Industry Leaders Together to Shape the Future of AI-Powered Workplaces",
+    "publisher": "CNW Group",
+    "url": "https://finance.yahoo.com/technology/ai/articles/yealink-brings-global-industry-leaders-040400393.html",
+    "published_at": "2026-11-05T04:04:00+00:00",
+    "analyzed_at": "2026-11-05T06:51:26.173150+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 555.7999877929688,
+      "previous_close": 517.54
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "IREN Stock Drops After Report Says It’s Behind Microsoft’s AI Spending Delay, As Investors Turn To Earnings",
+    "publisher": "Stocktwits",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/iren-stock-drops-report-says-035314763.html",
+    "published_at": "2026-11-05T03:53:14+00:00",
+    "analyzed_at": "2026-11-05T06:51:26.365880+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.3182,
+      "positive": 0.0,
+      "neutral": 0.874,
+      "negative": 0.126
+    },
+    "quote": {
+      "last_price": 555.7999877929688,
+      "previous_close": 517.54
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "MSFT",
+    "company": "Microsoft Corporation",
+    "title": "Texas data centers face uncertain future after Hinojosa wins governor’s race",
+    "publisher": "Reuters",
+    "url": "https://finance.yahoo.com/technology/articles/texas-data-centers-face-uncertain-172340564.html",
+    "published_at": "2026-11-05T03:17:17+00:00",
+    "analyzed_at": "2026-11-05T06:51:26.683904+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.3612,
+      "positive": 0.248,
+      "neutral": 0.604,
+      "negative": 0.148
+    },
+    "quote": {
+      "last_price": 555.7999877929688,
+      "previous_close": 517.54
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "TSLA Stock Slips Overnight: Analysts Flag Political, Premium Risks To SpaceX Merger — Cathie Wood’s ARK Buys Anyway",
+    "publisher": "Stocktwits",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/tsla-stock-slips-overnight-analysts-052212373.html",
+    "published_at": "2026-11-05T05:22:12+00:00",
+    "analyzed_at": "2026-11-05T06:51:27.710013+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.2732,
+      "positive": 0.0,
+      "neutral": 0.89,
+      "negative": 0.11
+    },
+    "quote": {
+      "last_price": 385.19000244140625,
+      "previous_close": 395.85
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "Tesla, Uber Could Triple In 5 Years? Elon Musk Ally Jason Calacanis Says Both Stocks Are ‘50% Undervalued’",
+    "publisher": "Stocktwits",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-uber-could-triple-5-041525654.html",
+    "published_at": "2026-11-05T04:15:25+00:00",
+    "analyzed_at": "2026-11-05T06:51:28.139206+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 385.19000244140625,
+      "previous_close": 395.85
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "Trump to Pardon Elon Musk Soon? Crypto Punters Bet as Ross Gerber Calls GOP Midterm Loss 'Worst Possible Outcome' for SpaceX CEO",
+    "publisher": "Benzinga Prediction Markets",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/trump-pardon-elon-musk-soon-024751388.html",
+    "published_at": "2026-11-05T02:47:51+00:00",
+    "analyzed_at": "2026-11-05T06:51:28.467839+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.6249,
+      "positive": 0.083,
+      "neutral": 0.686,
+      "negative": 0.231
+    },
+    "quote": {
+      "last_price": 385.19000244140625,
+      "previous_close": 395.85
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "Tesla Registrations Explode Across Europe as Iran War Sends Fuel Prices Soaring — But BYD and Chinese EV Rivals Are Gaining Fast",
+    "publisher": "Benzinga",
+    "url": "https://finance.yahoo.com/energy/articles/tesla-registrations-explode-across-europe-003014737.html",
+    "published_at": "2026-11-05T00:30:14+00:00",
+    "analyzed_at": "2026-11-05T06:51:28.886865+00:00",
+    "sentiment": {
+      "label": "positive",
+      "compound": 0.3071,
+      "positive": 0.141,
+      "neutral": 0.765,
+      "negative": 0.094
+    },
+    "quote": {
+      "last_price": 385.19000244140625,
+      "previous_close": 395.85
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "SpaceX, Tesla Stocks Fall After Elon Musk’s Election Bet Flounders",
+    "publisher": "The Wall Street Journal",
+    "url": "https://finance.yahoo.com/m/af43f364-b3f3-3bf6-a1f8-868c4fc5483d/spacex%2C-tesla-stocks-fall.html",
+    "published_at": "2026-11-04T22:21:39+00:00",
+    "analyzed_at": "2026-11-05T06:51:29.506753+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 385.19000244140625,
+      "previous_close": 395.85
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "SpaceX, Tesla, Micron, AMD, Lockheed, CVS, DJT, and More Stocks That Explain Today’s Market",
+    "publisher": "Barrons.com",
+    "url": "https://finance.yahoo.com/m/a945593c-d697-3ab1-a864-eea8376eb6d4/spacex%2C-tesla%2C-micron%2C-amd%2C.html",
+    "published_at": "2026-11-04T21:51:00+00:00",
+    "analyzed_at": "2026-11-05T06:51:29.878361+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 385.19000244140625,
+      "previous_close": 395.85
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "Stocks to Watch Recap: AMD, CoreWeave, McDonald’s, SpaceX",
+    "publisher": "The Wall Street Journal",
+    "url": "https://finance.yahoo.com/m/a38d192e-842e-35a0-b11a-cbf32e60ef0b/stocks-to-watch-recap%3A-amd%2C.html",
+    "published_at": "2026-11-04T21:23:14+00:00",
+    "analyzed_at": "2026-11-05T06:51:30.434214+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 385.19000244140625,
+      "previous_close": 395.85
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "The Blue Wave Sets Off a Potential Regime Change in Markets",
+    "publisher": "The Wall Street Journal",
+    "url": "https://finance.yahoo.com/m/fa47f0d5-f309-32d1-96e3-7c60965c15d1/the-blue-wave-sets-off-a.html",
+    "published_at": "2026-11-04T21:21:00+00:00",
+    "analyzed_at": "2026-11-05T06:51:30.688568+00:00",
+    "sentiment": {
+      "label": "neutral",
+      "compound": 0.0,
+      "positive": 0.0,
+      "neutral": 1.0,
+      "negative": 0.0
+    },
+    "quote": {
+      "last_price": 385.19000244140625,
+      "previous_close": 395.85
+    }
+  },
+  {
+    "event_type": "market_news_sentiment",
+    "ticker": "TSLA",
+    "company": "Tesla, Inc.",
+    "title": "Why a Democratic Sweep Is Crushing GE Vernova and More Industrial Stocks",
+    "publisher": "Barrons.com",
+    "url": "https://finance.yahoo.com/m/d4248e15-ebe4-37a6-8abc-7afa4544bdf6/why-a-democratic-sweep-is.html",
+    "published_at": "2026-11-04T21:14:00+00:00",
+    "analyzed_at": "2026-11-05T06:51:31.047852+00:00",
+    "sentiment": {
+      "label": "negative",
+      "compound": -0.3612,
+      "positive": 0.0,
+      "neutral": 0.815,
+      "negative": 0.185
+    },
+    "quote": {
+      "last_price": 385.19000244140625,
+      "previous_close": 395.85
+    }
+  }
+]
