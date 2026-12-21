@@ -1,4 +1,4 @@
-# Market Echo — Phase 1
+# Market Echo 
 
 This phase implements only the part currently being built:
 
